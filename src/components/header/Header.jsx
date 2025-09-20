@@ -4,7 +4,8 @@ const Header = () => {
   return (
     <View style={header.header_container}>
         <View style={header.header_containt}>
-            <TextInput placeholder='Search Restrourent..' placeholderTextColor={'#fff'} style={header.search}/>
+            {/* <TextInput placeholder='Search Restrourent..' /> */}
+            <TextInput placeholder='Search..' placeholderTextColor={'#fff'} style={header.search}/>
 
         </View>
 
