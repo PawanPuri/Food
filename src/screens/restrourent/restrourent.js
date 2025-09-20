@@ -56,4 +56,55 @@ export const res = StyleSheet.create({
     height: 180,
     resizeMode: 'cover',
   },
+  restrourent_list: {
+    width: '100%',
+    marginTop:30,
+    marginBottom:30
+  },
+  restrourent_cards: {
+    width: '94%',
+    alignSelf: 'center',
+  },
+  restrourent_card_img: {
+    width: '100%',
+    height: 200,
+    resizeMode: 'cover',
+    borderRadius:8
+  },
+  restrourent_card: {
+    backgroundColor: '#fff',
+    marginBottom:20,
+    // padding:10,
+    borderRadius:8,
+    position:'relative'
+  },
+  restrourent_address: {
+    color: '#000',
+    fontSize:18,
+    fontWeight:600
+  },
+  restrourent_name: {
+    color: '#000',
+        fontSize:18,
+    fontWeight:600
+  },
+  restrourent_des: {
+    color: '#9b9b9b',
+    fontWeight:600,
+    padding:10
+  },
+  restrourent_card_name:{
+    flexDirection:'row',
+    alignItems:'center',
+    justifyContent:'space-between',
+    padding:10
+  },
+  wish:{
+    width:30,
+    height:30,
+    position:'absolute',
+    right:0,
+    top:5,
+    tintColor:'orange'
+  }
 });
